@@ -16,11 +16,13 @@ Once created the study will appear in the table.
 To delete any study from the table first select it than click the "Delete Study" button.
 
 ## Study Info
-Info on the studies info -> update information, etc.
-At Study Info you can view all the information about the study you inputted when you first created the study. To update any information click the "Edit Info" button, make the necessary update(s), and click the green "Save" button at the bottom. Or, if you do not want to save your changes, click the red "Cancel" button.
+At Study Info you can view all the information about the study you inputted when you first created the study. 
 
 ![Screenshot 2024-10-24 131127](https://github.com/user-attachments/assets/901dc069-b430-490d-bdbf-1645020ed607)
+### Updating Study Info
+To update any information click the "Edit Info" button, make the necessary update(s), and click the green "Save" button at the bottom. Or, if you do not want to save your changes, click the red "Cancel" button.
 
+![Screenshot 2024-10-24 140517](https://github.com/user-attachments/assets/0554f7b3-3926-42dc-ae89-5b229964a33c)
 ## Studies Data Types
 In the Data Types tab we are able to add, update, and delete and data types connected with the study.
 
@@ -62,7 +64,7 @@ When adding a new user select the permission "Type", either Manager or Viewer, a
 ### Deleting a User
 To delete a user simply select the user with the boxes on the right of the table and click the "Remove User" button.
 
-![Screenshot 2024-10-24 135420](https://github.com/user-attachments/assets/a16bb215-2c07-44e4-b624-c467151d7252)
+![Screenshot 2024-10-24 140724](https://github.com/user-attachments/assets/4a423d14-754b-4edb-acf3-266f65a04427)
 ### Updating a User's Permissions
 In order to update a user's permissions between "Viewer" and "Manager" select the user and then click the blue "Update User Permissions" button. Then change the permission type and click "Save". You can only update the permissions of one user at a time.
 
