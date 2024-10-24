@@ -27,6 +27,7 @@ In the Data Types tab we are able to add, update, and delete and data types conn
 ![Screenshot 2024-10-24 132548](https://github.com/user-attachments/assets/f48d385b-b5e3-47d1-8beb-cf35ac168816)
 ### Adding Data Types
 In order to add a new data type click on the "Add Data Type" button and fill out the necessary information. Once created the data type will appear in the table.
+> Before adding a new Data Type to a study you must first add that Data Type to the application under the Data Types Page. Please refer to Data Types Wiki page for more information.
 
 ![Screenshot 2024-10-24 132708](https://github.com/user-attachments/assets/7437bd8d-3611-40f3-8ffb-834c20fb817f)
 ### Deleting Data Types
