@@ -1,4 +1,5 @@
 <img width="1309" alt="Screenshot 2024-10-22 at 4 16 06 PM" src="https://github.com/user-attachments/assets/c61e9333-df11-44f8-b856-0a1b39f2e41f">
+
 ### Participants
 A participant is an individual to be used in the studies. 
 
