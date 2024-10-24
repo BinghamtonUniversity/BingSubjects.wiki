@@ -2,10 +2,8 @@ Welcome to the BingSubjects wiki!
 
 ## Studies
 Studies Page is where you'll create, update, and delete all studies.
-Add create/update/remove operations for the studies datagrid
 
 ![Screenshot 2024-10-24 124801](https://github.com/user-attachments/assets/e08eed87-a40c-4951-b54c-41719baa391e)
-
 ### Creating and Deleting a Study
 #### Adding a Study
 In order to create new study click on the "Create Study" button and fill out the necessary information.
@@ -16,7 +14,7 @@ Once created the study will appear in the table.
 To delete any study from the table first select it than click the "Delete Study" button.
 
 ## Study Info
-At Study Info you can view all the information about the study you inputted when you first created the study. 
+At the Info tab you can view all the information about the study you inputted when you first created the study. 
 
 ![Screenshot 2024-10-24 131127](https://github.com/user-attachments/assets/901dc069-b430-490d-bdbf-1645020ed607)
 ### Updating Study Info
@@ -40,7 +38,7 @@ You can update the description of a data type by selecting it and using the "Upd
 ![Screenshot 2024-10-24 133503](https://github.com/user-attachments/assets/371beedd-dac6-4b84-9229-a4f65cd5b0ee)
 
 ## Studies Participants
-In the Participants tab we are manage all the study participants.
+In the Participants tab we are able to manage all the study participants.
 
 ![Screenshot 2024-10-24 134056](https://github.com/user-attachments/assets/2d27170c-17fb-4888-a246-e361afa0c1a2)
 ### Adding a New Participant
