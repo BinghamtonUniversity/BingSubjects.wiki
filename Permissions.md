@@ -1,20 +1,33 @@
-Ability | view_users | manage_users | view_permissions | manage_permissions | view_studies | manage_studies | view_participants | manage_participants | view_data_types | manage_data_types | view_study | manage_study
--- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-User Permissions |   |   |   |   |   |   |   |   |   |   |   |  
-View Users | x | x | x | x | x | x |   |   |   |   |   |  
-View Permissions |   |   | x | x |   |   |   |   |   |   |   |  
-Search Studies |   |   |   |   |   |   |   | x |   |   |   |  
-View Studies |   |   |   |   | x | x |   |   | x | x |   |  
-View Participants |   |   |   |   |   |   | x | x |   |   |   | x
-View Data Types |   |   |   |   | x | x |   |   | x | x |   | x
-Global Permissions |   |   |   |   |   |   |   |   |   |   |   |  
-Manage Users |   | x |   |   |   |   |   |   |   |   |   |  
-Manage Permissions |   |   |   | x |   |   |   |   |   |   |   |  
-Manage Studies |   |   |   |   |   | x |   |   |   |   |   |  
-Manage Participants |   |   |   |   |   |   |   | x |   |   |   |  
-Manage Data Types |   |   |   |   |   |   |   |   |   | x |   |  
-Study Permissions |   |   |   |   |   |   |   |   |   |   |   |  
-View Study |   |   |   |   | x | x |   |   |   |   | x | x
-Manage Study |   |   |   |   |   | x |   |   |   |   |   | x
-Report Permissions |   |   |   |   |   |   |   |   |   |   |   |  
+
+Abilities | view_users | manage_users | manage_permissions | view_studies | manage_studies | manage_data_types | view_participants | manage_participants | view_reports | manage_reports | run_reports | viewer | manager | viewer | owner
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+User Policy |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
+List Users in SideBar | x | x |   |   |   |   |   |   |   |   |   |   |   |   |  
+List/Search Users | x | x | x | x | x |   |   |   |   |   |   | x | x | x | x
+Manage Users |   | x |   |   |   |   |   |   |   |   |   |   |   |   |  
+Manage Permissions |   |   | x |   |   |   |   |   |   |   |   |   |   |   |  
+Study Policy |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
+List Studies in Sidebar |   |   |   | x | x |   |   |   |   |   |   | x* | x* |   |  
+List/Search Studies |   |   |   | x | x |   |   |   |   |   |   | x* | x* |   |  
+Manage Studies |   |   |   |   | x |   |   |   |   |   |   |   |   |   |  
+View Study |   |   |   | x | x |   |   |   |   |   |   | x* | x |   |  
+Manage Study |   |   |   |   | x |   |   |   |   |   |   |   | x* |   |  
+Participant Policy |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
+List Participants in Sidebar |   |   |   |   |   |   | x | x |   |   |   |   |   |   |  
+List/Search Participants |   |   |   | x | x |   | x | x |   |   |   |   | x |   |  
+View Participants |   |   |   |   |   |   | x | x |   |   |   |   | x |   |  
+Manage Participants |   |   |   |   |   |   |   | x |   |   |   |   |   |   |  
+View Participant Studies |   |   |   | x | x |   |   |   |   |   |   | x | x |   |  
+Data Type Policy |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
+List Data Types in Sidebar |   |   |   |   |   | x |   |   |   |   |   |   |   |   |  
+List/Search Data Types |   |   |   | x | x | x |   |   | x | x |   |   | x |   |  
+Manage Data Types |   |   |   |   |   | x |   |   |   |   |   |   |   |   |  
+Report Policy |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
+List Reports in SideBar |   |   |   |   |   |   |   |   | x | x | x |   |   | x* | x*
+List Reports |   |   |   |   |   |   |   |   | x | x | x |   |   | x* | x*
+View Reports |   |   |   |   |   |   |   |   | x | x | x |   |   | x* | x*
+Manage Reports |   |   |   |   |   |   |   |   |   | x |   |   |   |   | x*
+Run Report(s) |   |   |   |   |   |   |   |   |   |   | x |   |   |   | x*
+View Report |   |   |   |   |   |   |   |   |   | x |   |   |   | x | x
+Manage Report |   |   |   |   |   |   |   |   |   | x |   |   |   |   | x
 
