@@ -13,4 +13,7 @@ In order to create a new participant, you can simply use "Create New Participant
 In order to see the studies of a participant, please select a participant and use "Participant Studies"
 
 ## Sample Bulk Upload
-When uploading participants to BingSubjects please ensure all participants meet the following required fields: First Name, Last Name, Date of Birth, and Email.
+* When uploading participants to BingSubjects please ensure all participants meet the following required fields: First Name, Last Name, Date of Birth, and Email.
+* Use a text editor (Windows: Notepad, MacOs: TextEdit, or any kind of programming IDE that can edit any raw CSV) to ensure there is no empty row anyway in file, especially as the last line.
+* Sample CSV provided can be used as a starting point:
+[sample_participants_upload.csv](https://github.com/user-attachments/files/17548313/sample_participants_upload.csv)
