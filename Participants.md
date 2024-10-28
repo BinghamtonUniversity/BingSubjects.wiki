@@ -11,3 +11,6 @@ In order to create a new participant, you can simply use "Create New Participant
 
 ## Participant Studies
 In order to see the studies of a participant, please select a participant and use "Participant Studies"
+
+## Sample Bulk Upload
+When uploading participants to BingSubjects please ensure all participants meet the following required fields: First Name, Last Name, Date of Birth, and Email.
