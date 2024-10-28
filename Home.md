@@ -8,3 +8,4 @@ Welcome to the BingSubjects wiki!
 |[Getting Started with Studies](https://github.com/BinghamtonUniversity/BingSubjects/wiki/Studies)|
 |[Getting Started with Data Types](https://github.com/BinghamtonUniversity/BingSubjects/wiki/Data-Types)|
 |[Getting Started with Reports](https://github.com/BinghamtonUniversity/BingSubjects/wiki/Reports)|
+|[Permissions](https://github.com/BinghamtonUniversity/BingSubjects/wiki/Permissions)|
