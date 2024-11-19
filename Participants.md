@@ -12,8 +12,28 @@ In order to create a new participant, you can simply use "Create New Participant
 ## Participant Studies
 In order to see the studies of a participant, please select a participant and use "Participant Studies"
 
-## Sample Bulk Upload
+Sample Bulk Upload
+* Sample CSV provided in manual can be used as a template for bulk upload: It is entitled [sample_participants_upload.csv](https://github.com/user-attachments/files/17548313/sample_participants_upload.csv) 
 * When uploading participants to BingSubjects please ensure all participants meet the following required fields: First Name, Last Name, Date of Birth, and Email.
-* Use a text editor (Windows: Notepad, MacOs: TextEdit, or any kind of programming IDE that can edit any raw CSV) to ensure there is no empty row anyway in file, especially as the last line.
-* Sample CSV provided can be used as a starting point:
-[sample_participants_upload.csv](https://github.com/user-attachments/files/17548313/sample_participants_upload.csv)
+* Before uploading your file, check for empty rows that will cause uploading errors. If you prepared your bulk upload file in Excel, use a text editor (e.g., Windows: Notepad, MacOs: TextEdit, or any kind of programming IDE that can edit any raw CSV) to ensure there is no empty row anyway in file, especially as the last line. 
+In the example below, the same file is opened in Excel and Visual Studio Code. Row 3 is visible only when the file is open with a text editor. 
+
+### Delete every empty row, save, and upload your list.
+ 
+![bingsubjects1](https://github.com/user-attachments/assets/cb565a27-aeea-46ea-a193-6c6fbd9fcb78)
+
+![bingsubjects2](https://github.com/user-attachments/assets/765cbdae-a0bb-4039-99b1-89d3b1207e05)
+
+Below is the step-by-step to delete empty rows in Notepad in Windows. Similar procedures can be performed with other software applications. 
+Checking for Empty Rows in Windows
+When you open up the sample CSV in Excel, a blank row is created underneath your entries. In order to delete this blank row, follow these steps.
+
+1. Open up your Excel file Notepad. It should look as following:
+
+![bingsubjects3](https://github.com/user-attachments/assets/8cfc32ce-fc3f-4050-b090-6cac133c72e8)
+ 
+2. Place your cursor at the beginning of the last visible line. Press the down arrow on your keyboard to check if any extra lines. Usually, only one extra line is created. 
+
+![bingsubjects4](https://github.com/user-attachments/assets/f00251a2-840d-471a-9c5b-e888c233b50d)
+  
+3. Delete the empty line and save your file. At this point, you should no longer have any extra blank lines. If for any reason more than 1 extra blank line was created, delete those as well.
