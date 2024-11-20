@@ -12,8 +12,11 @@ In order to create a new participant, you can simply use "Create New Participant
 ## Participant Studies
 In order to see the studies of a participant, please select a participant and use "Participant Studies"
 
-Sample Bulk Upload
-* Sample CSV provided in manual can be used as a template for bulk upload: It is entitled [sample_participants_upload.csv](https://github.com/user-attachments/files/17548313/sample_participants_upload.csv) 
+## Sample Bulk Upload
+**Please use "YYYY-MM-DD" date formatting for all of the date entries in your bulk upload files**
+* Sample CSV provided in manual can be used as a template for bulk upload:  
+[sample_participants_upload.csv](https://github.com/user-attachments/files/17833610/sample_participants_upload.1.csv) 
+
 * When uploading participants to BingSubjects please ensure all participants meet the following required fields: First Name, Last Name, Date of Birth, and Email.
 * Before uploading your file, check for empty rows that will cause uploading errors. If you prepared your bulk upload file in Excel, use a text editor (e.g., Windows: Notepad, MacOs: TextEdit, or any kind of programming IDE that can edit any raw CSV) to ensure there is no empty row anyway in file, especially as the last line. 
 In the example below, the same file is opened in Excel and Visual Studio Code. Row 3 is visible only when the file is open with a text editor. 
