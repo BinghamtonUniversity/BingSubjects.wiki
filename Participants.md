@@ -31,12 +31,12 @@ Below is the step-by-step to delete empty rows in Notepad in Windows. Similar pr
 Checking for Empty Rows in Windows
 When you open up the sample CSV in Excel, a blank row is created underneath your entries. In order to delete this blank row, follow these steps.
 
-1. Open up your Excel file Notepad. It should look as following:
+1. Open up your Excel file in Notepad. It should look as following:
 
-![bingsubjects3](https://github.com/user-attachments/assets/8cfc32ce-fc3f-4050-b090-6cac133c72e8)
+![BSubject3](https://github.com/user-attachments/assets/d2ffb758-f55b-45ae-a05d-416ec5031d44)
  
 2. Place your cursor at the beginning of the last visible line. Press the down arrow on your keyboard to check if any extra lines. Usually, only one extra line is created. 
 
-![bingsubjects4](https://github.com/user-attachments/assets/f00251a2-840d-471a-9c5b-e888c233b50d)
+![BSubject4](https://github.com/user-attachments/assets/c442cc4b-d184-49ee-a707-084e7803cccf)
   
 3. Delete the empty line and save your file. At this point, you should no longer have any extra blank lines. If for any reason more than 1 extra blank line was created, delete those as well.
