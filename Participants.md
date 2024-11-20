@@ -23,9 +23,9 @@ In the example below, the same file is opened in Excel and Visual Studio Code. R
 
 ### Delete every empty row, save, and upload your list.
  
-![bingsubjects1](https://github.com/user-attachments/assets/cb565a27-aeea-46ea-a193-6c6fbd9fcb78)
+![BSubject1](https://github.com/user-attachments/assets/cbfd61cd-112a-49fb-adc2-bd7274e21ebd)
 
-![bingsubjects2](https://github.com/user-attachments/assets/765cbdae-a0bb-4039-99b1-89d3b1207e05)
+![BSubject2](https://github.com/user-attachments/assets/b61030e3-68cc-4846-ad63-0b5ea21579fc)
 
 Below is the step-by-step to delete empty rows in Notepad in Windows. Similar procedures can be performed with other software applications. 
 Checking for Empty Rows in Windows
