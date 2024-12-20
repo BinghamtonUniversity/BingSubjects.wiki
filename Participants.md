@@ -10,10 +10,10 @@ In order to create a new participant, you can simply use "Create New Participant
 * While creating a participant, you can also add them to an existing study. **If the study doesn't exist, it needs to be created first**
 
 For participants who provided data sharing but no contact sharing, please keep the following naming strategy as the filler for the required fields:
-First name: * aa# *, where # is the next available integer. 
-Last name: * aa# *
-Date of birth: * 9999-09-09 *
-Email: * aa#@dataonly.com *
+* First name: **aa#**, where # is the next available integer. 
+* Last name: **aa#**
+* Date of birth: **9999-09-09**
+* Email: **aa#@dataonly.com**
 
  
 
