@@ -9,13 +9,13 @@ In order to create a new participant, you can simply use "Create New Participant
 * The uniqueness constraint is for First Name, Date of Birth and Email of the participant
 * While creating a participant, you can also add them to an existing study. **If the study doesn't exist, it needs to be created first**
 
-For participants who provided data sharing but no contact sharing, please keep the following naming strategy as the filler for the required fields:
-* First name: **aa#**, where # is the next available integer. 
+For participants who provided data sharing but no contact sharing, please keep the following naming strategy as the filler for all required fields (note that **#** refers to the next available integer):
+* First name: **aa#** 
 * Last name: **aa#**
 * Date of birth: **9999-09-09**
 * Email: **aa#@dataonly.com**
 
- 
+Feel free to add in the comment section that only the data sharing consent was provided, and link this subject to the appropriate study. 
 
 ## Participant Studies
 In order to see the studies of a participant, please select a participant and use "Participant Studies"
